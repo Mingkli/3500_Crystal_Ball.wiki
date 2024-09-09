@@ -32,7 +32,7 @@ According to the previous findings of achieving the end goal by those four strat
 * Desire for Alternate Personalities (5 participants)
 * Preference for Solitude (2 participants)
 
-**Insights from first interviews**
+### Insights from first interviews
 > * Enhance Extroversion and Social Confidence
 > * Support Conditional Participation
 > * Address Discomfort with Noisy Environments
