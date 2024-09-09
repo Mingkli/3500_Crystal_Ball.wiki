@@ -17,11 +17,11 @@ According to the previous findings of achieving the end goal by those four strat
 
 * Immersive environment
 * Gaming design
-  * **role-playing** can immerse users more in characters -> immerse by a user-centred approach
+  * **role-playing** can immerse users more in characters -> immerse by a user-centred approach (Brunnmayr & Weiss, 2024)
 * Social media and real-time feedback
-  * **visualising a storyline** enhances user experience and relationship in the same immersive environment
+  * **visualising a storyline** enhances user experience and relationship in the same immersive environment (Wallner et al., 2023)
 * Interactive installation and spatial design
-  * using a **storyline** to increase **user engagement** and **be friendly in connecting environment** -> for social barriers
+  * using a **storyline** to increase **user engagement** and **be friendly in connecting environment** (Cameron, 2022) -> for social barriers
 
 ## User Research
 
@@ -131,4 +131,5 @@ Cameron, K. (2022). Using a storyline to increase engagement in a course review.
 
 Wallner, G., Wang, L., & Dormann, C. (2023). Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends. Proceedings of the ACM on Human-Computer Interaction, 7(CHI PLAY), 1002–1024. https://doi.org/10.1145/3611058
 ‌
+
 Brunnmayr, K., & Weiss, A. (2024). Approaching Future Robot Technologies via Speculative Role-Playing. https://doi.org/10.1145/3610978.3640570
