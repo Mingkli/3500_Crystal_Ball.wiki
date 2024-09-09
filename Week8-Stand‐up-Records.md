@@ -51,7 +51,7 @@ According to the previous findings of achieving the end goal by those four strat
 <img width="894" alt="probe2" src="https://github.com/user-attachments/assets/e11d2a95-ffdd-4bb1-96f1-67aa8c6bb338">
 
 
-**Insight from the Result**
+### Insight from the Result
 > Role-playing transforms party dynamics by moving interactions from the periphery to the centre, diversifying engagement, and intensifying the overall experience. This shift, driven by character roles, enhances interaction diversity and purpose, creating a dynamic and immersive environment.
 
 ## Design Opportunities
