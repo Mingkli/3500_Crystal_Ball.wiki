@@ -25,6 +25,16 @@ According to the previous findings of achieving the end goal by those four strat
 
 ## User Research
 
+### First Interview Questions
+What’s your major? Which semester...
+1. Do you consider yourself an introvert or extrovert?
+1. Do you like to participate in social events? like a party?
+1. Can you describe your usual level of involvement at parties?
+1. Do you like to make friends at parties? Do you talk to strangers at parties, if yes, what do you talk about? 
+1. Do you think your personality influences your social experience?
+1. Have you ever wished you could adopt a different personality or role in social settings? What kind of personality would you choose if you could?
+1. Have you ever participated in a role-play or character-driven activity？ If yes, Can you describe your experiences?
+
 ### First interview results
 * Enjoy Parties (7 participants)
 * Conditional Participation (2 participants)
@@ -32,12 +42,22 @@ According to the previous findings of achieving the end goal by those four strat
 * Desire for Alternate Personalities (5 participants)
 * Preference for Solitude (2 participants)
 
-### Insights from first interviews
+### Insights from the first interviews
 > * Enhance Extroversion and Social Confidence
 > * Support Conditional Participation
 > * Address Discomfort with Noisy Environments
 > * Encourage Role-Playing for New Experiences
 > * Accommodate the Need for Solitude
+
+### Second Interview Questions
+1. Could you tell me about your experiences at parties? How comfortable are you with engaging with new people at these parties?
+1. What kind of party are you interested in? What kind of activities do you want to have at a party?
+1. Have you ever played role-playing games? If so, how was your experience? If not, what expectations do you have for role-playing games?
+1. What kind of role do you prefer in a social setting?
+1. What are your initial thoughts on using a device that assigns you a character and storyline during a party?
+1. How likely would you be to interact with others if you were given a specific character or storyline? Why?
+1. Would you prefer this kind of interaction over traditional socialising at parties? Why or why not?
+1. Which features of this device do you find most appealing? If you could add or change something about the device, what would it be?
 
 ### Second interview insights & feedback
 > * **Great for ice-breaking:** The crystal ball effectively broke the ice, encouraging ongoing conversations.
@@ -45,8 +65,39 @@ According to the previous findings of achieving the end goal by those four strat
 > * **Best for Pre-Event Warm-Up:** Ideal as a pre-event activity, it should transition to regular socialising afterwards.
 > * **Task-Driven Engagement:** Task-driven activities like puzzles would enhance engagement and enjoyment.
 
+## Combined Probe Activity: "Character Engagement at a Party"
+
+### Stage 1: Party Zone Preference
+**Materials Needed:**
+* A large poster or digital image of a party scene with different zones (e.g., dance floor, bar, lounge area).
+* Stickers for participants to place on the poster.
+
+**Instructions:**
+* Ask participants to place a sticker, with their name on it,  in the area of the party scene where they would most like to stay during a party.
+* Observe the choices and note the most popular areas.
+
+### Stage 2: Character and Interaction Mapping
+**Materials Needed:**
+* Printed cutouts or stickers of different characters (e.g., Vampire, Hero, Billionaire, Assassin).
+* Stickers or markers representing types of interactions (e.g., Talking, Fighting, Dancing).
+* A second copy of the same party scene poster from Stage 1.
+
+**Instructions:**
+* Ask participants to choose a character they like and place it in the area of the party scene where they would like to stay. And write their name on it.
+* Provide them with interaction stickers and ask them to link their character with another character or area in the scene using these interactions (e.g., place a Vampire next to a Billionaire and connect them with a ‘Dancing’ sticker).
+* Allow participants to create multiple connections if they wish.
+
+### Analysis:
+Compare the two posters (from Stage 1 and Stage 2) to observe any changes in engagement or area preference when characters and interactions are introduced.
+Discuss how the character choice and interaction type influenced their engagement with different areas or other characters at the party.
+
+### Conclusion:
+Use the results to determine if different characters or personalities change how people engage in a party environment.
+
 **Result from Probe**
+
 <img width="947" alt="probe1" src="https://github.com/user-attachments/assets/c908574f-6f79-417d-8a9f-776ada1a9bf9">
+
 
 <img width="894" alt="probe2" src="https://github.com/user-attachments/assets/e11d2a95-ffdd-4bb1-96f1-67aa8c6bb338">
 
