@@ -10,15 +10,18 @@ The interactive crystal ball enhances party interactions through simple and intu
 
 According to the previous findings of achieving the end goal by those four strategies, we explore further what functionalities we can provide through the four strategies.
 
+<img width="356" alt="four strategies" src="https://github.com/user-attachments/assets/d681d95a-a49e-4157-b2bc-b0885ed8347a">
+
+
 **Social activity strategy:**
 
 * Immersive environment
 * Gaming design
-* * **role-playing** can immerse users more in characters -> immerse by a user-centred approach
+  * **role-playing** can immerse users more in characters -> immerse by a user-centred approach
 * Social media and real-time feedback
-* * **visualising a storyline** enhances user experience and relationship in the same immersive environment
+  * **visualising a storyline** enhances user experience and relationship in the same immersive environment
 * Interactive installation and spatial design
-* * using a **storyline** to increase **user engagement** and **be friendly in connecting environment** -> for social barriers
+  * using a **storyline** to increase **user engagement** and **be friendly in connecting environment** -> for social barriers
 
 ## User Research
 
@@ -37,26 +40,31 @@ According to the previous findings of achieving the end goal by those four strat
 > * Accommodate the Need for Solitude
 
 ### Second interview insights & feedback
-* Great for ice-breaking: The crystal ball effectively broke the ice, encouraging ongoing conversations.
-* Strong Appeal of the Crystal Ball: Participants enjoyed the crystal ball but were less enthusiastic about the AR features, preferring story-focused interactions.
-* Best for Pre-Event Warm-Up: Ideal as a pre-event activity, it should transition to regular socialising afterwards.
-* Task-Driven Engagement: Task-driven activities like puzzles would enhance engagement and enjoyment.
+> * **Great for ice-breaking:** The crystal ball effectively broke the ice, encouraging ongoing conversations.
+> * **Strong Appeal of the Crystal Ball:** Participants enjoyed the crystal ball but were less enthusiastic about the AR features, preferring story-focused interactions.
+> * **Best for Pre-Event Warm-Up:** Ideal as a pre-event activity, it should transition to regular socialising afterwards.
+> * **Task-Driven Engagement:** Task-driven activities like puzzles would enhance engagement and enjoyment.
 
 **Result from Probe**
+<img width="947" alt="probe1" src="https://github.com/user-attachments/assets/c908574f-6f79-417d-8a9f-776ada1a9bf9">
+
+<img width="894" alt="probe2" src="https://github.com/user-attachments/assets/e11d2a95-ffdd-4bb1-96f1-67aa8c6bb338">
+
 
 **Insight from the Result**
 > Role-playing transforms party dynamics by moving interactions from the periphery to the centre, diversifying engagement, and intensifying the overall experience. This shift, driven by character roles, enhances interaction diversity and purpose, creating a dynamic and immersive environment.
 
 ## Design Opportunities
 
-* Immersive TRPG Experience: Integrate immersive, narrative-driven TRPG elements into party environments to encourage structured and meaningful social interactions.
-* Dynamic Personalization: Use AI-driven dynamic content, such as real-time script generation, to create personalized and inclusive experiences, ensuring participants remain engaged (Dušek, 2022).
-* Cultural and Social Inclusivity: Incorporate personalized game elements that adapt to participants’ preferences and backgrounds, helping to bridge cultural gaps and enhance inclusivity.
-* Immersive Environment Design: Utilize AR object tracking, spatial positioning (Christoph Bichlmeier, 2023), and spatial audio technologies to create interactive, immersive party environments that encourage deeper social interaction through shared, culturally enriched experiences.
-* Interactive Spaces and Social Media Integration: Design interactive physical spaces with touchscreens or projection displays (Olsson, 2019), and integrate social media platforms to expand participation, enable real-time sharing, and strengthen community engagement (Pitafi, 2024).
+* **Immersive TRPG Experience:** Integrate immersive, narrative-driven TRPG elements into party environments to encourage structured and meaningful social interactions.
+* **Dynamic Personalization:** Use AI-driven dynamic content, such as real-time script generation, to create personalized and inclusive experiences, ensuring participants remain engaged (Dušek, 2022).
+* **Cultural and Social Inclusivity:** Incorporate personalized game elements that adapt to participants’ preferences and backgrounds, helping to bridge cultural gaps and enhance inclusivity.
+* **Immersive Environment Design:** Utilize AR object tracking, spatial positioning (Christoph Bichlmeier, 2023), and spatial audio technologies to create interactive, immersive party environments that encourage deeper social interaction through shared, culturally enriched experiences.
+* **Interactive Spaces and Social Media Integration:** Design interactive physical spaces with touchscreens or projection displays (Olsson, 2019), and integrate social media platforms to expand participation, enable real-time sharing, and strengthen community engagement (Pitafi, 2024).
 
 ## Storyboard
 
+<img width="1274" alt="storyboard" src="https://github.com/user-attachments/assets/aba543f5-0f78-47f8-968c-e869cc00d83c">
 
 
 ### Reference
