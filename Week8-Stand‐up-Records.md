@@ -1,4 +1,4 @@
-# Design Research
+# Design Process Overview
 
 Based on the background research, we figured out the domain of creating an attractive and inclusive social environment for university students. To achieve our end goals, we have ongoing research to explore more design opportunities and concepts.
 
