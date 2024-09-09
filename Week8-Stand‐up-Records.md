@@ -117,6 +117,14 @@ Use the results to determine if different characters or personalities change how
 
 <img width="1274" alt="storyboard" src="https://github.com/user-attachments/assets/aba543f5-0f78-47f8-968c-e869cc00d83c">
 
+## Feedback
+Thinking about what interactions mobile phones cannot do.
+* the device for a specific purpose
+* 2D may be one of the options (think about the system operations)
+* think about what interaction will happen (the scene and sequence in multiple users)
+* how they interact with the customised
+* relying on the back end to control the storylines
+* narrow down the users to fewer
 
 ### Reference
 Christoph Bichlmeier. (2023). Interaction with AI-Controlled Characters in AR Worlds. Springer Handbooks, 131–155. https://doi.org/10.1007/978-3-030-67822-7_6
