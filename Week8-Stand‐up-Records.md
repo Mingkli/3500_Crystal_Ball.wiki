@@ -120,6 +120,7 @@ Use the results to determine if different characters or personalities change how
 ## Feedback
 Thinking about what interactions mobile phones cannot do.
 * the device for a specific purpose
+* removing hologram
 * 2D may be one of the options (think about the system operations)
 * think about what interaction will happen (the scene and sequence in multiple users)
 * how they interact with the customised
