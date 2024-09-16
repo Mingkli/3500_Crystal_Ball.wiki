@@ -1,7 +1,7 @@
 _These are the design records after the week 8 stand-up feedback from tutors. We have some iterations to make our role-play storyline concept more specific._
 
 # Iteration
-### We are creating a puzzle-solving plot-oriented game. In the interactive mode, players can interact with other players, exchange information, and complete plot tasks.
+**We are creating a puzzle-solving plot-oriented game. In the interactive mode, players can interact with other players, exchange information, and complete plot tasks.**
 
 * Confirming the core functionalities
 * Confirming which functions we are replacing by mock-up, and which are real
