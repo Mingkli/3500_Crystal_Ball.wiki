@@ -34,7 +34,7 @@ The current version limits free choice, but future versions will give more freed
 
 
 # Prototype Evaluation Report (from user testing)
-To continuously iterate the prototype, our team conducts user testing based on the previous prototype, prototype 1. Based on the feedback, our prototype 2 has four different iterations. The gathering data and outcomes are shown in the following:
+To continuously iterate the prototype, our team conducts user testing based on the previous prototype, prototype 1. Based on the feedback, our prototype 2 has iterations in four different aspects. The gathering data and outcomes are shown in the following:
 ### Method: Think Aloud
 ### Number of Participants: 5
 
@@ -74,6 +74,7 @@ The main objectives of this user testing were to:
 
 # Prototype 2
 ### Material Preparation
+* from 
 * Initial
 * Now
 
