@@ -67,14 +67,12 @@ The main objectives of this user testing were to:
 * The participants specifically mentioned that they liked the visual feedback provided by the glowing crystal ball after an interaction. This element enhanced their experience and added a sense of satisfaction to the interaction process.
 
 ## Actionable Insights and Next Steps:
-* **Display mode:** For the second iteration, we remove the hologram and display the text instructions on a screen placed inside a crystal ball so that the information is clearly visible.
-* **Interaction and Device:** We will use Wi-Fi and Bluetooth sensors to provide specific instructions to users when they are interacting, effectively reducing misleading information and increasing better interaction experience. In addition, add a button operation before an interaction to divide the three actions they want to apply.
+* **Display mode:** For the second iteration, we remove the hologram and display the text instructions on a screen placed inside a crystal ball to make the information visible.
+* **Interaction and Device:** We will use Wi-Fi and Bluetooth sensors to provide specific instructions to users when they are interacting, effectively reducing misleading information and increasing better interaction experience. In addition, a button operation should be added before an interaction to divide the three actions they want to apply.
 * **Enhancing Immersion with Visual Elements:** We will design appropriate scenes for the narrative and display them via a computer or projector to create a more immersive experience for users, addressing the feedback regarding the lack of dynamism in text-only storytelling.
-* **Delaying the Effect of Silent Interactions:** We will modify the game logic so that interactions involving silence will take effect in the next round, preventing immediate feedback and improving the flow of interaction, as suggested.
+* **Delaying the Effect of Silent Interactions:** We will modify the game logic so that interactions involving silence will take effect in the next round, preventing immediate feedback and improving interaction flow, as suggested.
 
 # Prototype 2
 ### Material Preparation
-* from 
-* Initial
-* Now
+
 
