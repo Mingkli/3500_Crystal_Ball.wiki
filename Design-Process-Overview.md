@@ -30,9 +30,11 @@ We iterated and finalised the game mechanics and interaction methods during **we
 
 **Iteration 2: Role Play and Hologram (week 8)**
 > * **Objective:** Applying hologram feature to increase interaction.
-> * **Design:** A user selects a role based on their preference and interacts with others with a crystal ball.
+> * **Design improvement:**
+>   * Adding hologram for presenting the role and text instruction
+>   * Consider colouring feedback, such as lighting up one colour after the user successfully interacts with others.
+>   * Distance ultrasonic sensors and Bluetooth to detect and exchange data with others.
 > * **Game mechanics:**
->   * Players select a role based on their preference
->   * Storyline interaction with the easy feedback
-> * **User feedback:** Players like the relaxed and gaming-like interaction mode but looking forward to a more immersive user experience.
-> * **Planned improvement:** Strengthen the way of role-play and increase the level and depth of interactions.
+>   * Applying hologram for displaying role and story development.
+> * **User feedback:** Most users believe that the hologram feature is interesting but redundant, they focus more on the interaction and story.
+> * **Planned improvement:** Concentrate on the story experience and the depth of interaction instead of the hologram.
