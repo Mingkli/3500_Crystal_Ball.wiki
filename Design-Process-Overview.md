@@ -5,6 +5,15 @@ _put poster and supported material here_
 _prototype related_
 
 ## Summary
+### Core concept
+Social interactions play a key role in modern university life, both for students' mental health and for expanding their social networks. However, many university freshmen and introverted individuals often encounter social barriers in social situations such as parties. According to (Jeong, 2023), these barriers not only limit their participation, but also affect their overall party experience and opportunities to connect with others.
+The core concept we designed aims to increase social interactions and participation in parties. The main problems include:
+1. Social barriers: University freshmen or introverted individuals often find it difficult to fit in at parties due to shyness, lack of conversation topics, or not knowing how to start a conversation (Jeong, 2023).
+1. Participation imbalance: At parties, there is often an imbalance between the interactions of active participants and passive participants, causing some participants to feel neglected or marginalized (Scott, 2005.).
+1. Cultural and language differences: For international students, cultural and language differences may further exacerbate social isolation and make it difficult for them to connect with local students (Wilczewski & Alon, 2023).
+1. Lack of party experience: As people's demand for new things increases, traditional forms of party interaction often fail to continuously attract participants, causing them to feel bored or lose interest (Danckert & Merrifield, 2018).
+
+Based on these findings, we designed an interactive crystal ball device that helps break down social barriers, promote dialogue and collaboration, and enhance the overall party experience by guiding users into role-playing interactions that drive the storyline.
 
 ## Design Process - Key Points of Prototype Iterations and Developments
 
