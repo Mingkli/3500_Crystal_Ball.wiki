@@ -6,9 +6,7 @@ _prototype related_
 
 ## Summary
 
-## Design Process
-
-### Key Points of Prototype Iterations and Developments
+## Design Process - Key Points of Prototype Iterations and Developments
 
 **Iteration 1: Initial Concept (week 6)**
 > * **Objective:** Reducing social pressure and increasing participation, designing an interactive device with different role selections.
@@ -41,3 +39,16 @@ _prototype related_
 > * **Game mechanics:**
 >   * Adjusting the way to create the story due to the limitations of the words and memories of OpenAI API.
 > * **Planned improvement:** Adjusting the game mechanics.
+
+**Iteration 4: Prototype 2 (week 11)**
+> * **Objective:** Finishing the code interactions and prototype, which can achieve multiple endings.
+> * **Design improvement:**
+>   * Conducting the data exchange between Bluetooth and the screen also creates different branches of the storyline.
+>   * With multiple ending designs, players can affect the story development based on the interaction process.
+>   * Modifying the story to reduce the interactive time.
+> * **Game mechanics:**
+>   * Adding feature: turn the LED light off after completing the interaction successfully.
+>   * Data was successfully exchanged using the Bluetooth and WIFI sensor.
+> * **Planned improvement:** 
+>   * Preparing the tradeshow materials.
+>   * Soldering and combining the prototype model.
