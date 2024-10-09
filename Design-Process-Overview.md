@@ -52,3 +52,22 @@ _prototype related_
 > * **Planned improvement:** 
 >   * Preparing the tradeshow materials.
 >   * Soldering and combining the prototype model.
+
+## Work Allocation
+* **Background Research**
+   * Literature research: **Yi-Chen Fu/ Jiaqi Zhang/ Caiyan Jin**
+   * Interview: **Mingkun Li/ Jue Ma**
+* **Design**
+   * Codebase: **Mingkun Li**
+   * Prototype design
+     * Scene: **Caiyan Jin**
+     * Script: **Jiaqi Zhang**
+   * Prototype Model: **All Team**
+   * User testing: **Yi-Chen Fu/ Jiaqi Zhang**
+   * Ethical consideration: **Caiyan Jin/ Jue Ma**
+* **Tradeshow Material**
+   * Poster: **Jiaqi Zhang**
+   * Boucher: **Jue Ma**
+   * Social media: **Yi-Chen Fu**
+   * Wiki page updated: **Yi-Chen Fu**
+   * Design process overview: **Yi-Chen Fu/ Jiaqi Zhang**
