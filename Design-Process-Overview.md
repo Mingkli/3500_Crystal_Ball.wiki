@@ -36,5 +36,17 @@ We iterated and finalised the game mechanics and interaction methods during **we
 >   * Distance ultrasonic sensors and Bluetooth to detect and exchange data with others.
 > * **Game mechanics:**
 >   * Applying hologram for displaying role and story development.
+>   * Using OpenAI API to create the background and storyline for players.
 > * **User feedback:** Most users believe that the hologram feature is interesting but redundant, they focus more on the interaction and story.
 > * **Planned improvement:** Concentrate on the story experience and the depth of interaction instead of the hologram.
+
+**Iteration 3: Technical Issues and Interaction Definition (week 9)**
+> * **Objective:** Considering technical sensor and game logic issues.
+> * **Design improvement:**
+>   * Replacing hologram feature with monitor screen
+>   * Redefining the interactive mechanics, such as effective interaction and the number of actual rounds to confirm whether it pushes the party participation and feeling.
+>   * Confirming the Bluetooth and WIFI sensors are working for the prototype.
+>   * Finding suitable material for building crystal balls.
+> * **Game mechanics:**
+>   * Adjusting the way to create the story due to the limitations of the words and memories of OpenAI API.
+> * **Planned improvement:** Adjusting the game mechanics.
