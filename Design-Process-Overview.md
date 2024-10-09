@@ -5,7 +5,7 @@ _put poster and supported material here_
 _prototype related_
 
 ## Summary
-### Core concept
+### Core Concept
 Social interactions play a key role in modern university life, both for students' mental health and for expanding their social networks. However, many university freshmen and introverted individuals often encounter social barriers in social situations such as parties. According to (Jeong, 2023), these barriers not only limit their participation, but also affect their overall party experience and opportunities to connect with others.
 The core concept we designed aims to increase social interactions and participation in parties. The main problems include:
 1. **Social barriers:** University freshmen or introverted individuals often find it difficult to fit in at parties due to shyness, lack of conversation topics, or not knowing how to start a conversation (Jeong, 2023).
