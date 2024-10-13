@@ -191,3 +191,8 @@ Ivan touches the artifact, but its power spirals out of control. The ruins colla
  
 **Sophia’s Perspective:**
 Sophia successfully destroys the artifact, preventing a greater catastrophe. She and Leon escape the ruins, but the victory comes at a great cost as the artifact’s power and secrets are lost forever.
+
+# Scence
+![Round 1_merged-1](https://github.com/user-attachments/assets/feff824e-c35c-4ea8-b1f7-20a1a056466d)
+![Round 1_merged-2](https://github.com/user-attachments/assets/0ac8ad48-ed9c-44fb-9a85-0c3999145223)
+![Round 1_merged-3](https://github.com/user-attachments/assets/b96af242-1e32-40c4-b642-97f679cde8ad)
