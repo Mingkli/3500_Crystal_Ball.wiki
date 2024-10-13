@@ -11,7 +11,7 @@ Four adventurers enter a mysterious ruin in search of a legendary artifact. Each
 
 ## Interacting progress
 1. Initial Preparation:
-   1. Each player is assigned a role (explorer Leon, archaeologist Leah, treasure hunter Ivan, mysterious priest Sofia). The game host informs the players of the role settings and personal clues before the game starts.
+   1. Each player is assigned a role (explorer Leon, archaeologist Lia, treasure hunter Ivan, mysterious priest Sophia). The game host informs the players of the role settings and personal clues before the game starts.
    1. Each character holds different clues. The player's goal is to obtain enough information through interaction during the game, unlock the secret passage where the artifact is located, and determine its fate.
 1. Round interaction:
    1. Each player can choose to interact with any other player once at the beginning of each round. The action can be to tell the truth, lie, or remain silent.
@@ -22,7 +22,7 @@ Four adventurers enter a mysterious ruin in search of a legendary artifact. Each
    1. During each round, players will not know what actions others have chosen. Each player's choice will be kept secret, and only until the last moment of the game will all players' decisions affect the final outcome.
 
 ## Ending Trigger
-In the **current version**, the game's outcome leads to a **fixed single ending** because the interactions for each round are pre-determined. Although the actions of all players will affect the progress of the plot, the final outcome is preset and cannot be changed through free interaction. _The fixed ending is consistent with the story background, and players can still experience the climax of the plot and the final choice of fate._
+In the **current version**, the game's outcome leads to a fixed single ending because the interactions for each round are pre-determined. Although the actions of all players will affect the progress of the plot, the final outcome is preset and cannot be changed through free interaction. _The fixed ending is consistent with the story background, and players can still experience the climax of the plot and the final choice of fate._
 
 However, in future versions, players will be free to choose different modes of operation (tell the truth, lie, or remain silent) in each round of interaction and influence the direction of the story through their choices. At that time, the game will trigger **four possible endings** based on different player behaviours:
 1. **Real-world ending**: All players tell enough truth, cooperate to solve all the puzzles and finally seal the artifact.
