@@ -122,14 +122,15 @@ Combining these existing solutions, we have integrated story-based role-playing 
 
 ## Appendix
 
-a
-![image](https://github.com/user-attachments/assets/e1f518c2-f87a-4cf5-9d90-d4f09afc4fc8)
+1. 
+![image](https://github.com/user-attachments/assets/fa813bce-4c5c-4b12-97ff-e05e243b2929)
 The Jackbox Party Pack on Steam. (n.d.). Store.steampowered.com. https://store.steampowered.com/app/331670/The_Jackbox_Party_Pack/
 
-b
-![image](https://github.com/user-attachments/assets/a4bae233-03e1-49bd-8ca5-94101810de86)
+2. 
+![image](https://github.com/user-attachments/assets/594f887c-79bc-4488-9e8d-eac2cd495e26)
 (2024). Pokemon.com. https://www.pokemon.com/us/pokemon-video-games/pokemon-go
 
-c
-![image](https://github.com/user-attachments/assets/9e7471a5-f10b-4cf3-a74f-0734fcb8b002)
+3. 
+![image](https://github.com/user-attachments/assets/fc002fdb-b96f-4fc7-ac24-5479e90ad64c)
 https://uwb.woxuwireless.com/views/wxcaseshow/industrialManufact/passage/Deji_Art_Museum.html
+
