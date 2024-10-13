@@ -127,18 +127,24 @@ Combining these existing solutions, we have integrated story-based role-playing 
 
 * Olsson, T., Jarusriboonchai, P., Woźniak, P., Paasovaara, S., Väänänen, K., & Lucero, A. (2020). Technologies for Enhancing Collocated Social Interaction: Review of Design Solutions and Approaches. Computer Supported Cooperative Work, 29(1–2), 29–83. https://doi.org/10.1007/s10606-019-09345-0
 
+* Unsplash. (2018, November 26). Photo by Jakob Braun on Unsplash. Unsplash.com. https://unsplash.com/photos/country-map-illustration-DD0fKMPg8ZA
+
+* Zaeo. (2022, December). a person holding a glass. Unsplash.com; Unsplash. https://unsplash.com/photos/a-person-holding-a-glass-ACUNH8954Pc
+
+* The Jackbox Party Pack on Steam. (n.d.). Store.steampowered.com. https://store.steampowered.com/app/331670/The_Jackbox_Party_Pack/
+
+* (2024). Pokemon.com. https://www.pokemon.com/us/pokemon-video-games/pokemon-go
+
+* Deji Art Museum, UWB positioning technology brings you a different immersive experience. (2019). Woxuwireless.com. https://uwb.woxuwireless.com/views/wxcaseshow/industrialManufact/passage/Deji_Art_Museum.html
+
 ## Appendix
 
 1. 
 ![image](https://github.com/user-attachments/assets/fa813bce-4c5c-4b12-97ff-e05e243b2929)
 
-The Jackbox Party Pack on Steam. (n.d.). Store.steampowered.com. https://store.steampowered.com/app/331670/The_Jackbox_Party_Pack/
-
 2. 
 ![image](https://github.com/user-attachments/assets/594f887c-79bc-4488-9e8d-eac2cd495e26)
-(2024). Pokemon.com. https://www.pokemon.com/us/pokemon-video-games/pokemon-go
 
 3. 
 ![image](https://github.com/user-attachments/assets/fc002fdb-b96f-4fc7-ac24-5479e90ad64c)
-https://uwb.woxuwireless.com/views/wxcaseshow/industrialManufact/passage/Deji_Art_Museum.html
 
