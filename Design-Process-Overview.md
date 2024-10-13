@@ -1,8 +1,15 @@
 # Welcome to the 3500_Crystal_Ball wiki!
 
-_put poster and supported material here_
+![Destiny_poster](https://github.com/user-attachments/assets/f70f761d-2cd3-43a8-ab11-96360ee0b5f3)
 
-_prototype related_
+![1](https://github.com/user-attachments/assets/42bfcf87-1853-46c3-83d9-43bea9bc987d)
+![2](https://github.com/user-attachments/assets/0ce000ff-166c-496d-8307-9ba3551c5b85)
+
+https://www.instagram.com/crystalball_2024/profilecard/?igsh=MXJoNTFxZ3luYTdyZw==
+
+https://github.com/user-attachments/assets/3153d48f-cfe9-404d-a1e7-e93c721e6eab
+
+
 
 ## Summary
 ### Core Concept
