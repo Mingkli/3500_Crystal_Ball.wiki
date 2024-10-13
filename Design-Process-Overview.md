@@ -123,7 +123,7 @@ Combining these existing solutions, we have integrated story-based role-playing 
 ## Appendix
 
 1. 
-![image](https://github.com/user-attachments/assets/fa813bce-4c5c-4b12-97ff-e05e243b2929)
+![image](https://github.com/user-attachments/assets/fa813bce-4c5c-4b12-97ff-e05e243b2929 width=60% /)
 The Jackbox Party Pack on Steam. (n.d.). Store.steampowered.com. https://store.steampowered.com/app/331670/The_Jackbox_Party_Pack/
 
 2. 
