@@ -37,6 +37,7 @@ Combining these existing solutions, we have integrated story-based role-playing 
 > * **Design:** A user selects a role based on their preference and interacts with others with a crystal ball.
 > * **Game mechanics:**
 >   * Players select a role based on their preference
+>   * Using OpenAI API source to create a storyline based on the roles
 >   * Storyline interaction with the easy feedback
 > * **User feedback:** Players like the relaxed and gaming-like interaction mode but looking forward to a more immersive user experience.
 > * **Planned improvement:** Strengthen the way of role-play and increase the level and depth of interactions.
