@@ -76,4 +76,118 @@ The main objectives of this user testing were to:
 ### Material Preparation
 ![material iteration](https://github.com/user-attachments/assets/22bde0a4-d1cc-492f-9c34-2c6c9281cbed)
 
+# Script
+## Background:
+Four adventurers enter a mysterious ruin in search of the legendary artifact. The ruin is collapsing, and each person holds part of the clues necessary to uncover the artifact's location. They must either collaborate or betray each other to unlock the artifact’s power and decide its fate. The artifact holds great power, but also great risk. After three rounds of interaction, the story will lead to a fixed ending.
+ 
+## Character Setup and Clues:
+### Character A: Leon (Explorer)
+* Motivation: Leon wants to use the artifact to change the past and save his teammates who died on a previous adventure.
+* Clue: A fragment of the map showing the hidden passage entrance, but he needs help decoding the runes to find it.
+### Character B: Lia (Archeologist)
+* Motivation: Lia seeks to unlock the secrets of the artifact and use it for scientific research and personal advancement.
+* Clue: Partial decoding of the runes, with knowledge on how to open the passage.
+### Character C: Ivan (Treasure Hunter)
+* Motivation: Ivan plans to find the artifact and sell it on the black market for a huge fortune.
+* Clue: He holds the lock code that controls the mechanisms within the ruins and can open the passage early.
+### Character D: Sophia (Mystical Priestess)
+* Motivation: Sophia believes the artifact is too dangerous and must be destroyed before it falls into anyone’s hands.
+* Clue: An ancient spell to destroy the artifact, which she knows how to use.
 
+***
+ 
+### Round 1: Initial Exploration and Information Sharing
+**Scenario:**
+The four adventurers meet in the ruins’ hall, where the walls are covered with ancient runes. Each person holds part of the clue to finding the artifact’s location, but none of them fully trust each other. They must share some information to uncover the secret passage entrance.
+
+> **Character A (Leon) interacts with Character D (Sophia):**
+> * Leon decides to tell Sophia the truth about his map and asks for her help decoding the runes.
+> 
+> **Dialogue:**
+> * "Sophia, I have the map showing the passage location. I need you to interpret the runes to find the entrance."
+ 
+> **Character B (Lia) interacts with Character C (Ivan):**
+> * Lia chooses to lie to Ivan, claiming she has fully decoded the runes to get his help unlocking the passage.
+> 
+> **Dialogue:**
+> * "Ivan, I’ve decoded all the runes and know the passage location. Will you help me with your lock code?"
+ 
+> **Character C (Ivan) interacts with Character D (Sophia):**
+> * Ivan decides to tell Sophia the truth about his lock code but hides his plan to take the artifact for himself
+> 
+> **Dialogue:**
+> * "Sophia, I have the lock code to open the passage. If we work together, we can reach the artifact faster."
+ 
+> **Character D (Sophia) interacts with Character B (Lia):**
+> * Sophia distrusts Lia and decides to silence her to stop her from misleading the others.
+> 
+> **Action:**
+> * "Silence Lia."
+
+***
+
+### Round 2: The Breakdown of Trust
+**Scenario:**
+The ruins begin to tremble as the adventurers get closer to the passage entrance. Trust between them is quickly falling apart as they prepare to betray one another for control over the artifact. Lia has been silenced and cannot participate in this round.
+ 
+> **Character A (Leon) interacts with Character B (Lia):**
+> * Leon lies to Lia, pretending to have already found the entrance to the passage in an effort to get more information from her, but Lia cannot respond because she is silenced.
+> 
+> **Dialogue:**
+> * "Lia, I’ve found the passage entrance. We can enter together, but I still need you to decode the runes."
+ 
+> **Character B (Lia):**
+> * Lia is silenced and cannot interact in this round. She must observe the actions of others without being able to act.
+ 
+> **Character C (Ivan) interacts with Character A (Leon):**
+> * Ivan silences Leon, suspecting that Leon’s goals might conflict with his own.
+> 
+> **Action:**
+> * "Silence Leon."
+ 
+> **Character D (Sophia) interacts with Character C (Ivan):**
+> * Sophia lies to Ivan, claiming the artifact is cursed to deter him from pursuing it.
+> 
+> **Dialogue:**
+> * "If you touch the artifact, it will curse you with endless suffering."
+
+***
+### Round 3: Betrayal and Fate’s Decision
+**Scenario:**
+The adventurers reach the entrance to the temple where the artifact lies. Each must decide whether to cooperate or betray the others, and these choices will shape their fate. Leon is silenced this round, and Lia has regained her voice after being silenced in the previous round.
+ 
+> **Character A (Leon):**
+> * Leon is silenced by Ivan and cannot interact or act during this round. He can only observe the actions of others.
+ 
+> **Character B (Lia) interacts with Character A (Leon):**
+> * Lia tells Leon a lie, claiming she can safely activate the artifact to convince him to help her. Leon cannot respond as he is silenced.
+> 
+> **Dialogue:**
+> * "Don’t worry, Leon. I’ve fully decoded the runes. We can activate the artifact safely."
+ 
+> **Character C (Ivan) interacts with Character B (Lia):**
+> * Ivan silences Lia once again, preventing her from interfering with his plan to take the artifact.
+> 
+> **Action:**
+> * "Silence Lia."
+ 
+> **Character D (Sophia) interacts with Character C (Ivan):**
+> * Sophia tells Ivan the truth about the artifact’s destructive power and urges him to destroy it.
+> 
+> **Dialogue:**
+> * "Ivan, if you keep chasing the artifact, we’ll all face disaster. We must destroy it."
+
+***
+### _Fixed Ending: Artifact’s Destruction and Ruins Collapse_
+
+**Leon’s Perspective:**
+Leon watches as Ivan activates the mechanism and finds the artifact. But, as Sophia predicted, touching the artifact causes the ruins to collapse. Leon abandons his desire to use the artifact and escapes with Sophia.
+ 
+**Lia’s Perspective:**
+Lia is silenced once again in the final moments and is unable to issue any commands. Trapped in the collapsing ruins, she perishes under the rubble.
+ 
+**Ivan’s Perspective:**
+Ivan touches the artifact, but its power spirals out of control. The ruins collapse, and he is crushed by the collapsing temple, his greed leading to his death.
+ 
+**Sophia’s Perspective:**
+Sophia successfully destroys the artifact, preventing a greater catastrophe. She and Leon escape the ruins, but the victory comes at a great cost as the artifact’s power and secrets are lost forever.
