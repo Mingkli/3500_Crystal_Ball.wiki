@@ -96,22 +96,6 @@ Combining these existing solutions, we have integrated story-based role-playing 
    * Wiki page updated: **Yi-Chen Fu**
    * Design process overview: **Yi-Chen Fu/ Jiaqi Zhang**
 
-| **Main Task**          | **Subtasks**                      | **Assigned Team Members**          |
-|------------------------|-----------------------------------|------------------------------------|
-| **Background Research**| Literature Research               | Yi-Chen Fu, Jiaqi Zhang, Caiyan Jin|
-|                        | Interviews                        | Mingkun Li, Jue Ma                 |
-| **Design**             | Codebase                          | Mingkun Li                         |
-|                        | Scene                             | Caiyan Jin                         |
-|                        | Script                            | Jiaqi Zhang                        |
-|                        | Prototype Model                   | All Team                           |
-|                        | User Testing                      | Yi-Chen Fu, Jiaqi Zhang            |
-|                        | Ethical Consideration             | Caiyan Jin, Jue Ma                 |
-| **Tradeshow Material** | Poster                            | Jiaqi Zhang                        |
-|                        | Brochure                          | Jue Ma                             |
-|                        | Social Media                      | Yi-Chen Fu                         |
-|                        | Wiki Page Updated                 | Yi-Chen Fu                         |
-| **Design Process Overview** |                               | Yi-Chen Fu, Jiaqi Zhang            |
-
 ***
 
 ## Reference
