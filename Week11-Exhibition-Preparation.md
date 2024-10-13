@@ -1,3 +1,20 @@
+# Prototype
+### Prototype Design
+![prototype](https://github.com/user-attachments/assets/99bbb235-06f3-43ae-bf7d-00db4964a699)
+
+### Soldering
+
+https://github.com/user-attachments/assets/11601c46-2631-4fa4-b27b-863364028609
+
+
+### Prototype Testing
+
+https://github.com/user-attachments/assets/3d8b938e-2115-496d-8a21-d56f450ff89a
+
+![testing img2](https://github.com/user-attachments/assets/799dc72d-131c-486a-b1bf-6afa2c499e3d)
+
+
+# Promotional Material
 To prepare for the exhibition and provide a better experience for players, our team decided to design a poster to describe the prototype idea, using a brochure to explain the rules of the role-playing game, as well as promoting the product through social media accounts, such as Instagram.
 
 ### Poster 
