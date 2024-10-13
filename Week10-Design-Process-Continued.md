@@ -74,5 +74,6 @@ The main objectives of this user testing were to:
 
 # Prototype 2
 ### Material Preparation
+![material iteration](https://github.com/user-attachments/assets/22bde0a4-d1cc-492f-9c34-2c6c9281cbed)
 
 
