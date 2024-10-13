@@ -17,7 +17,7 @@ The core concept we designed aims to increase social interactions and participat
 Based on these findings, we designed an interactive crystal ball device that helps break down social barriers, promote dialogue and collaboration, and enhance the overall party experience by guiding users into role-playing interactions that drive the storyline.
 
 ### Design Inspiration
-Our ‘Crystal Ball’ interactive device was designed through a step-by-step process of in-depth analysis of existing literature and social technologies. First, by studying the mechanics of games such as ‘Jackbox Party Pack’ and ‘Pokemon Go’, we found that task-driven gamification can help users establish dialogue and form partnerships, thereby breaking down social barriers (Olsson et al., 2020). Therefore, through the design of plot missions, we encourage users to interact and promote plot development, so that they can overcome the awkwardness of meeting for the first time in a relaxed environment and enhance the social experience. In addition, we also referenced the case of the virtual interactive technology at the Deji Art Museum in Nanjing, which allows visitors to gain an in-depth understanding of historical scenes and stories through role-playing and immersive experiences. This technology made us realise that an interactive narrative approach can allow users to more naturally immerse themselves in virtual scenarios, enhancing their overall experience and emotional investment. 
+Our ‘Crystal Ball’ interactive device was designed through a step-by-step process of in-depth analysis of existing literature and social technologies. First, by studying the mechanics of games such as ‘Jackbox Party Pack’（Appendix a） and ‘Pokemon Go’(Appendix b), we found that task-driven gamification can help users establish dialogue and form partnerships, thereby breaking down social barriers (Olsson et al., 2020). Therefore, through the design of plot missions, we encourage users to interact and promote plot development, so that they can overcome the awkwardness of meeting for the first time in a relaxed environment and enhance the social experience. In addition, we also referenced the case of the virtual interactive technology at the Deji Art Museum in Nanjing(Appendix c), which allows visitors to gain an in-depth understanding of historical scenes and stories through role-playing and immersive experiences. This technology made us realise that an interactive narrative approach can allow users to more naturally immerse themselves in virtual scenarios, enhancing their overall experience and emotional investment. 
 
 Combining these existing solutions, we have integrated story-based role-playing with a dynamic task mechanism. The crystal ball is used as an interactive medium to drive the development of the character's tasks. The user's choices will directly affect the fate of their character in the story, thus deepening the sense of immersion. This sense of immersion, combined with the task-driven plot design, can enhance user engagement and allow users to become more deeply immersed in the interactive experience (Brunnmayr & Weiss, 2024). Secondly, our device will provide real-time feedback, enhancing the participant's interactive experience through a visualised storyline. Through the integration of these design ideas, we believe that the ‘Crystal Ball’ installation can effectively promote social interaction and bring a deeper participatory experience to the party scene, enhancing the overall social atmosphere.
 
@@ -119,3 +119,17 @@ Combining these existing solutions, we have integrated story-based role-playing 
 * Danckert, J., & Merrifield, C. (2018). Boredom, sustained attention and the default mode network. Experimental Brain Research, 236(9), 2507–2518. https://doi.org/10.1007/s00221-016-4617-5
 
 * Olsson, T., Jarusriboonchai, P., Woźniak, P., Paasovaara, S., Väänänen, K., & Lucero, A. (2020). Technologies for Enhancing Collocated Social Interaction: Review of Design Solutions and Approaches. Computer Supported Cooperative Work, 29(1–2), 29–83. https://doi.org/10.1007/s10606-019-09345-0
+
+## Appendix
+
+a
+![image](https://github.com/user-attachments/assets/e1f518c2-f87a-4cf5-9d90-d4f09afc4fc8)
+The Jackbox Party Pack on Steam. (n.d.). Store.steampowered.com. https://store.steampowered.com/app/331670/The_Jackbox_Party_Pack/
+
+b
+![image](https://github.com/user-attachments/assets/a4bae233-03e1-49bd-8ca5-94101810de86)
+(2024). Pokemon.com. https://www.pokemon.com/us/pokemon-video-games/pokemon-go
+
+c
+![image](https://github.com/user-attachments/assets/9e7471a5-f10b-4cf3-a74f-0734fcb8b002)
+https://uwb.woxuwireless.com/views/wxcaseshow/industrialManufact/passage/Deji_Art_Museum.html
