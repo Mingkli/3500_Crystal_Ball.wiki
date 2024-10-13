@@ -42,6 +42,9 @@ Combining these existing solutions, we have integrated story-based role-playing 
 > * **Planned improvement:** Strengthen the way of role-play and increase the level and depth of interactions.
 
 **Iteration 2: Role Play and Hologram (week 8)**
+
+https://github.com/user-attachments/assets/bbcf23a1-8d13-4128-854f-5de393adb856
+
 > * **Objective:** Applying hologram feature to increase interaction.
 > * **Design improvement:**
 >   * Adding hologram for presenting the role and text instruction
@@ -64,7 +67,13 @@ Combining these existing solutions, we have integrated story-based role-playing 
 >   * Adjusting the way to create the story due to the limitations of the words and memories of OpenAI API.
 > * **Planned improvement:** Adjusting the game mechanics.
 
+https://github.com/user-attachments/assets/e70b1104-1c3e-43f2-aff9-01c58a43594d
+
+
 **Iteration 4: Prototype 2 (week 11)**
+
+https://github.com/user-attachments/assets/7552445a-19f4-4634-ae03-3cbaaee0d830
+
 > * **Objective:** Finishing the code interactions and prototype, which can achieve multiple endings.
 > * **Design improvement:**
 >   * Conducting the data exchange between Bluetooth and the screen also creates different branches of the storyline.
@@ -76,6 +85,8 @@ Combining these existing solutions, we have integrated story-based role-playing 
 > * **Planned improvement:** 
 >   * Preparing the tradeshow materials.
 >   * Soldering and combining the prototype model.
+
+![testing img](https://github.com/user-attachments/assets/856e61e4-f34b-4746-a41f-bcc1b0dee54e)
 
 ## Work Allocation
 * **Background Research**
@@ -122,13 +133,16 @@ Combining these existing solutions, we have integrated story-based role-playing 
 * Deji Art Museum, UWB positioning technology brings you a different immersive experience. (2019). Woxuwireless.com. https://uwb.woxuwireless.com/views/wxcaseshow/industrialManufact/passage/Deji_Art_Museum.html
 
 ## Appendix
-
-1. 
+1.
 ![image](https://github.com/user-attachments/assets/fa813bce-4c5c-4b12-97ff-e05e243b2929)
 
-2. 
+2.
 ![image](https://github.com/user-attachments/assets/594f887c-79bc-4488-9e8d-eac2cd495e26)
 
-3. 
+3.
 ![image](https://github.com/user-attachments/assets/fc002fdb-b96f-4fc7-ac24-5479e90ad64c)
+
+4.
+![prototype](https://github.com/user-attachments/assets/11b95018-30db-488a-8409-7c88f1c87f9a)
+
 
