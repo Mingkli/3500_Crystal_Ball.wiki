@@ -87,6 +87,8 @@ https://github.com/user-attachments/assets/7552445a-19f4-4634-ae03-3cbaaee0d830
 >   * Soldering and combining the prototype model.
 
 ![testing img](https://github.com/user-attachments/assets/856e61e4-f34b-4746-a41f-bcc1b0dee54e)
+![IMG_3932](https://github.com/user-attachments/assets/cad99c7a-b46c-4653-935f-b5e7cefc117a)
+
 
 ## Work Allocation
 * **Background Research**
